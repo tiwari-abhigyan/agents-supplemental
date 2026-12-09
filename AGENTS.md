@@ -26,8 +26,6 @@ Load only applicable guides, including multiple when an action crosses topics. A
 Ground actions in verified current facts; diagnose failures before retrying; verify outcomes before claiming success. Keep concise state for persistent work. Report actual checks and unresolved gaps in the normal handoff. Follow the skill's stop conditions rather than guessing or bypassing safeguards.
 
 
-For durable goals/progress, follow `goal-tracking/SKILL.md`; all tracking instructions, scripts, DB selection and SQLite data live in `goal-tracking/` (no parallel state ledger).
-
 ## Required security guidance
 
 For planning, design, implementation, refactoring, testing, review,
