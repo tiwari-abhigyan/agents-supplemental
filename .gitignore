@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agent-local state and confidential scratch (never publish)
+.agents/STATE.md
+.agents/scratch/
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store

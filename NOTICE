@@ -1,0 +1,18 @@
+Agents Supplemental
+
+Except where a directory-specific license applies, original repository material
+is distributed under the Apache License, Version 2.0 (see LICENSE).
+The reality-first directory includes its own copy for standalone distribution.
+
+The secure-engineering directory is distributed under the MIT license reproduced
+in secure-engineering/LICENSE. It adapts security-audit material from:
+https://github.com/cloudflare/security-audit-skill
+Copyright (c) 2025-2026 Cloudflare, Inc.
+
+Modifications: audit-oriented instructions were condensed and reorganized into
+preventive controls, lifecycle gates, regression checks, and operational guidance.
+Formal audit orchestration and validators are not included. The adaptation used
+a local source snapshot; an exact upstream revision was not recorded.
+
+Cloudflare attribution describes provenance, not affiliation or endorsement.
+Directory-specific licenses must accompany standalone copies of the skills.
