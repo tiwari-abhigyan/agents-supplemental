@@ -11,6 +11,7 @@ No runtime dependency for using the skills. No hosted service, telemetry, or aut
 | Skill | Purpose | Load when |
 |---|---|---|
 | [reality-first](reality-first/SKILL.md) | Verify facts before acting; diagnose failures; make small changes; protect data; preserve concise state | Planning, coding, testing, deployment, operations, and handoff |
+| [goal-tracking](goal-tracking/README.md) | Self-contained SQLite tracker: goal → project → task → unit, dated history, bounded resume views | Durable multi-step goals and progress checkpoints |
 | [secure-engineering](secure-engineering/SKILL.md) | Apply security invariants throughout the product lifecycle | Designing or changing trust-sensitive code, data, clients, infrastructure, or operations |
 
 **Reality-first** covers planning, verification, code changes, confidentiality, data/migrations, operations, product/client quality, and continuity. Most topic guides are approximately 130–350 words.
